@@ -1,0 +1,17 @@
+{
+  "name": "VAD Ergothérapie – Centre gérontologique du Roussillon",
+  "short_name": "VAD Ergo",
+  "description": "Compte rendu de visite à domicile en ergothérapie, sur téléphone, hors ligne.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EDF1F5",
+  "theme_color": "#142A4C",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
